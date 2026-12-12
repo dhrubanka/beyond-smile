@@ -1,153 +1,31 @@
 ---
-import { Check, ShieldCheck, BadgeCheck, Heart } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
+const promises = [
+  'Personalized care for every patient',
+  'Modern techniques and quality dental materials',
+  'Comprehensive dental solutions under one roof',
+  'Affordable treatment without compromising on quality',
+  'A comfortable, hygienic and welcoming environment',
+];
 ---
 
-<section id="about" class="py-24 bg-white">
-  <div class="container mx-auto px-4">
-    <div class="grid lg:grid-cols-2 gap-16 items-center">
-      
-      <!-- Left Content -->
-      <div class="reveal-left">
-        <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-primary-100 text-primary-700 text-sm font-semibold tracking-wide mb-4">About Us</span>
-        <h2 class="text-4xl font-bold text-gray-900 mb-6">
-          About <span class="text-primary-600">Beyond Smile Dental Care</span>
-        </h2>
-        
-        <p class="text-lg text-gray-600 mb-8 leading-relaxed">
-          For over 5 years, Beyond Smile Dental Care has been providing exceptional dental care 
-          to families in our community. We combine state-of-the-art technology with 
-          compassionate, personalized treatment to ensure every patient receives the 
-          highest quality care.
-        </p>
-
-        <!-- Mission Statement -->
-        <div class="bg-primary-50 rounded-2xl p-6 mb-8 border border-primary-100">
-          <h3 class="text-xl font-semibold text-gray-900 mb-3">Our Mission</h3>
-          <p class="text-gray-700 leading-relaxed">
-            To provide comprehensive, comfortable, and affordable dental care while 
-            building lasting relationships with our patients based on trust, respect, 
-            and exceptional service.
-          </p>
-        </div>
-
-        <!-- Key Features -->
-        <div class="space-y-4">
-          <div class="flex items-start space-x-4">
-            <div class="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center mt-0.5 flex-shrink-0">
-              <Check class="w-4 h-4 text-emerald-600" />
-            </div>
-            <div>
-              <h4 class="font-semibold text-gray-900">Patient-Centered Care</h4>
-              <p class="text-gray-600 text-sm">Every treatment plan is customized to meet your unique needs and goals</p>
-            </div>
-          </div>
-
-          <div class="flex items-start space-x-4">
-            <div class="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center mt-0.5 flex-shrink-0">
-              <Check class="w-4 h-4 text-emerald-600" />
-            </div>
-            <div>
-              <h4 class="font-semibold text-gray-900">Advanced Technology</h4>
-              <p class="text-gray-600 text-sm">Latest dental technology for precise diagnosis and comfortable treatment</p>
-            </div>
-          </div>
-
-          <div class="flex items-start space-x-4">
-            <div class="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center mt-0.5 flex-shrink-0">
-              <Check class="w-4 h-4 text-emerald-600" />
-            </div>
-            <div>
-              <h4 class="font-semibold text-gray-900">Flexible Scheduling</h4>
-              <p class="text-gray-600 text-sm">Early morning, evening, and weekend appointments available</p>
-            </div>
-          </div>
-
-          <div class="flex items-start space-x-4">
-            <div class="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center mt-0.5 flex-shrink-0">
-              <Check class="w-4 h-4 text-emerald-600" />
-            </div>
-            <div>
-              <h4 class="font-semibold text-gray-900">Insurance Friendly</h4>
-              <p class="text-gray-600 text-sm">We accept most dental insurance plans and offer flexible payment options</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Content - Facility Images -->
-      <div class="space-y-6 reveal-right">
-        <div class="rounded-2xl overflow-hidden h-80 shadow-xl">
-          <img
-            src="/office_interior.jpeg"
-            alt="Modern Dental Office Interior at Beyond Smile Dental Care"
-            class="w-full h-full object-cover"
-            loading="lazy"
-          />
-        </div>
-
-        <div class="grid grid-cols-2 gap-4">
-          <div class="bg-white border border-gray-100 rounded-xl p-6 text-center shadow-sm card-hover reveal reveal-delay-1">
-            <div class="text-3xl font-bold text-primary-600 mb-1">5+</div>
-            <div class="text-gray-500 text-sm">Years of Experience</div>
-          </div>
-
-          <div class="bg-white border border-gray-100 rounded-xl p-6 text-center shadow-sm card-hover reveal reveal-delay-2">
-            <div class="text-3xl font-bold text-emerald-600 mb-1">500+</div>
-            <div class="text-gray-500 text-sm">Happy Patients</div>
-          </div>
-
-          <div class="bg-white border border-gray-100 rounded-xl p-6 text-center shadow-sm card-hover reveal reveal-delay-3">
-            <div class="text-3xl font-bold text-purple-600 mb-1">98%</div>
-            <div class="text-gray-500 text-sm">Satisfaction Rate</div>
-          </div>
-
-          <div class="bg-white border border-gray-100 rounded-xl p-6 text-center shadow-sm card-hover reveal reveal-delay-4">
-            <div class="text-3xl font-bold text-orange-600 mb-1">24/7</div>
-            <div class="text-gray-500 text-sm">Emergency Care</div>
-          </div>
-        </div>
-      </div>
+<section id="about" class="about-section">
+  <div class="about-layout">
+    <div class="about-intro">
+      <div class="about-eyebrow"><span></span> Welcome to Beyond Smile</div>
+      <h2>Where healthy smiles begin and confidence <em>lasts.</em></h2>
+      <p class="about-lead">Every smile deserves exceptional care, compassion and attention.</p>
+      <a href="#book-appointment" class="about-link">Come experience the difference <ArrowRight size={17} /></a>
     </div>
-
-    <!-- Values Section -->
-    <div class="mt-16">
-      <h3 class="text-3xl font-bold text-center text-gray-900 mb-10 reveal">Our Core Values</h3>
-      
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="text-center reveal reveal-delay-1 card-hover p-8 rounded-2xl">
-          <div class="w-16 h-16 bg-primary-100 rounded-xl flex items-center justify-center mx-auto mb-6">
-            <BadgeCheck class="w-8 h-8 text-primary-600" />
-          </div>
-          <h4 class="text-xl font-semibold text-gray-900 mb-3">Excellence</h4>
-          <p class="text-gray-500 text-sm leading-relaxed">
-            We strive for excellence in everything we do, from clinical care to patient service, 
-            continuously improving our skills and knowledge.
-          </p>
-        </div>
-
-        <div class="text-center reveal reveal-delay-2 card-hover p-8 rounded-2xl">
-          <div class="w-16 h-16 bg-emerald-100 rounded-xl flex items-center justify-center mx-auto mb-6">
-            <ShieldCheck class="w-8 h-8 text-emerald-600" />
-          </div>
-          <h4 class="text-xl font-semibold text-gray-900 mb-3">Integrity</h4>
-          <p class="text-gray-500 text-sm leading-relaxed">
-            Honest communication, ethical practices, and transparent treatment recommendations 
-            guide every interaction with our patients.
-          </p>
-        </div>
-
-        <div class="text-center reveal reveal-delay-3 card-hover p-8 rounded-2xl">
-          <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mx-auto mb-6">
-            <Heart class="w-8 h-8 text-purple-600" />
-          </div>
-          <h4 class="text-xl font-semibold text-gray-900 mb-3">Compassion</h4>
-          <p class="text-gray-500 text-sm leading-relaxed">
-            We understand dental anxiety and work to create a comfortable, caring environment 
-            where every patient feels heard and valued.
-          </p>
-        </div>
-      </div>
+    <div class="about-story">
+      <p>At Beyond Smile Dental Care, our mission is to provide comprehensive, modern and affordable dental care in a comfortable, friendly and patient-focused environment.</p>
+      <p>Under the guidance of <strong>Dr. Bishal Kalita, MDS (PHD)</strong>, we are committed to quality dental treatment grounded in clinical excellence, ethical practice and personalized care. With a passion for dentistry and continuous learning, Dr. Kalita combines advanced knowledge, modern techniques and a gentle approach to help every patient feel at ease.</p>
+      <p>From routine check-ups and preventive care to root canal treatment, braces and aligners, dental implants and restorative dentistry, we aim to make quality care accessible and comfortable for everyone.</p>
     </div>
-
+  </div>
+  <div class="about-promise">
+    <div class="about-promise-heading"><span>THE BEYOND SMILE PROMISE</span><h3>Care built around <em>you.</em></h3><p>Your smile, our passion.</p></div>
+    <ul>{promises.map((promise) => <li><span><Check size={15} /></span>{promise}</li>)}</ul>
+    <div class="about-promise-note">We don’t just treat teeth — we care for people, restore confidence and help create healthy smiles that last a lifetime.</div>
   </div>
 </section>

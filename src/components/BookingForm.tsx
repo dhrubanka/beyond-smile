@@ -141,12 +141,12 @@ export default function BookingForm() {
   };
 
   return (
-    <section id="book-appointment" className="py-24 bg-gradient-to-br from-primary-50 to-white">
-      <div className="container mx-auto px-4">
+    <section id="book-appointment" className="py-16 md:py-24 bg-gradient-to-br from-primary-50 to-white">
+      <div className="container mx-auto px-5 sm:px-8">
         <div className="max-w-4xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-12">
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-sm font-semibold tracking-wide mb-4">Book Now</span>
+            <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-primary-100 text-primary-700 text-sm font-semibold tracking-wide mb-4">Book Now</span>
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Book Your Appointment</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               Ready to get started? Fill out the form below and we'll connect with you via WhatsApp 
@@ -155,7 +155,7 @@ export default function BookingForm() {
           </div>
 
           {/* Booking Form */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 md:p-12">
+          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 sm:p-8 md:p-12">
             {/* Emergency Notice */}
             <div className="bg-red-50 border-l-4 border-red-500 p-4 mb-8 rounded-r-lg">
               <div className="flex items-center">
@@ -320,7 +320,7 @@ className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus
                   className={`inline-flex items-center px-8 py-4 rounded-xl font-semibold text-lg transition-colors duration-200 ${
                     isSubmitting 
                       ? 'bg-gray-400 text-white cursor-not-allowed' 
-                      : 'bg-emerald-600 text-white hover:bg-emerald-700 hover:shadow-lg hover:shadow-emerald-600/20'
+                      : 'bg-primary-600 text-white hover:bg-primary-700 hover:shadow-lg hover:shadow-primary-600/20'
                   }`}
                 >
                   {isSubmitting ? (
@@ -362,12 +362,12 @@ className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus
             </div>
 
             <div className="text-center p-6 bg-white rounded-xl shadow-sm border border-gray-100 card-hover">
-              <div className="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <Mail className="w-6 h-6 text-emerald-600" />
+              <div className="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+                <Mail className="w-6 h-6 text-primary-700" />
               </div>
               <h3 className="font-semibold text-gray-900 mb-2">Email Us</h3>
               <p className="text-gray-600 text-sm mb-3">Send us your questions</p>
-              <a href="mailto:beyondsmiledentalcare@gmail.com" className="text-green-600 hover:text-green-700 font-medium transition-colors break-all text-sm">
+              <a href="mailto:beyondsmiledentalcare@gmail.com" className="text-primary-700 hover:text-primary-900 font-medium transition-colors break-all text-sm">
                 beyondsmiledentalcare@gmail.com
               </a>
             </div>

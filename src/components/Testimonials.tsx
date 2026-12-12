@@ -45,8 +45,8 @@ const TestimonialCard: React.FC<{ testimonial: Testimonial; isActive: boolean }>
 }) => {
   return (
     <div className={`transition-all duration-500 ${isActive ? 'opacity-100 scale-100' : 'opacity-0 scale-95 absolute pointer-events-none'}`}>
-      <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mx-auto max-w-4xl">
-        <div className="flex items-start space-x-6">
+      <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 sm:p-8 mx-auto max-w-4xl">
+        <div className="flex flex-col sm:flex-row items-start gap-4 sm:gap-6">
           {/* Avatar Placeholder */}
           <div className="flex-shrink-0">
             <div className="w-16 h-16 bg-gradient-to-br from-primary-400 to-primary-600 rounded-full flex items-center justify-center shadow-lg">
@@ -63,7 +63,7 @@ const TestimonialCard: React.FC<{ testimonial: Testimonial; isActive: boolean }>
               {[...Array(5)].map((_, i) => (
                 <Star
                   key={i}
-                  className={`w-5 h-5 ${i < testimonial.rating ? 'text-yellow-400 fill-yellow-400' : 'text-gray-300'}`}
+                  className={`w-5 h-5 ${i < testimonial.rating ? 'text-primary-500 fill-primary-500' : 'text-gray-300'}`}
                 />
               ))}
             </div>
@@ -74,7 +74,7 @@ const TestimonialCard: React.FC<{ testimonial: Testimonial; isActive: boolean }>
             </blockquote>
 
             {/* Patient Info */}
-            <div className="flex items-center justify-between">
+            <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <div className="font-semibold text-gray-900">{testimonial.name}</div>
                 <div className="text-gray-600 text-sm">{testimonial.location}</div>
@@ -88,7 +88,7 @@ const TestimonialCard: React.FC<{ testimonial: Testimonial; isActive: boolean }>
 
             {/* Before/After Badge */}
             {testimonial.beforeAfter && (
-              <div className="mt-4 inline-flex items-center px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm">
+              <div className="mt-4 inline-flex items-center px-3 py-1 bg-primary-100 text-primary-800 rounded-full text-sm">
                 <Camera className="w-4 h-4 mr-1" />
                 Before/After Photos Available
               </div>
@@ -143,8 +143,8 @@ export default function Testimonials() {
   };
 
   return (
-    <section className="py-24 bg-white">
-      <div className="container mx-auto px-4">
+    <section className="py-16 md:py-24 bg-white">
+      <div className="container mx-auto px-5 sm:px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
           <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-primary-100 text-primary-700 text-sm font-semibold tracking-wide mb-4">Testimonials</span>
@@ -157,7 +157,7 @@ export default function Testimonials() {
 
         {/* Testimonial Carousel */}
         <div 
-          className="relative mb-12"
+          className="relative mb-12 pb-16 sm:pb-0"
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
           onTouchStart={handleTouchStart}
@@ -176,7 +176,7 @@ export default function Testimonials() {
           {/* Navigation Arrows */}
           <button
             onClick={prevTestimonial}
-            className="absolute left-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white shadow-lg rounded-full flex items-center justify-center hover:bg-gray-50 transition-colors duration-200 border border-gray-100"
+            className="absolute left-1/2 -translate-x-[120%] bottom-0 sm:left-4 sm:translate-x-0 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 w-12 h-12 bg-white shadow-lg rounded-full flex items-center justify-center hover:bg-gray-50 transition-colors duration-200 border border-gray-100"
             aria-label="Previous testimonial"
           >
             <ChevronLeft className="w-6 h-6 text-gray-600" />
@@ -184,7 +184,7 @@ export default function Testimonials() {
 
           <button
             onClick={nextTestimonial}
-            className="absolute right-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white shadow-lg rounded-full flex items-center justify-center hover:bg-gray-50 transition-colors duration-200 border border-gray-100"
+            className="absolute right-1/2 translate-x-[120%] bottom-0 sm:right-4 sm:translate-x-0 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 w-12 h-12 bg-white shadow-lg rounded-full flex items-center justify-center hover:bg-gray-50 transition-colors duration-200 border border-gray-100"
             aria-label="Next testimonial"
           >
             <ChevronRight className="w-6 h-6 text-gray-600" />
