@@ -114,7 +114,7 @@ export default function BookingForm() {
     setIsSubmitting(true);
 
     const message = generateWhatsAppMessage();
-    const whatsappNumber = '+919549213923';
+    const whatsappNumber = '+919085364794';
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
     
     window.open(whatsappUrl, '_blank');
